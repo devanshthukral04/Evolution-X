@@ -1,0 +1,8 @@
+[
+  {"id":"genesis","name":"Genesis","description":"A balanced arena for observing early adaptation.","status":"available","population":48,"food":170,"regeneration":12,"metabolism":0.55,"palette":"teal"},
+  {"id":"survival","name":"Survival of the Fittest","description":"Sparse nutrients increase competition for energy.","status":"available","population":56,"food":65,"regeneration":5,"metabolism":0.85,"palette":"gold"},
+  {"id":"predator","name":"Predator vs Prey","description":"A larger predator population explores the same five-biome ecosystem.","status":"available","population":60,"food":125,"regeneration":11,"metabolism":0.65,"predators":0.25,"palette":"rose"},
+  {"id":"social","name":"Social Evolution","description":"High population density creates opportunities for costly chemical signaling.","status":"available","population":76,"food":150,"regeneration":13,"metabolism":0.62,"predators":0.04,"palette":"violet"},
+  {"id":"extreme","name":"Extreme Adaptation","description":"An energy-stress arena with dense obstacles.","status":"available","population":48,"food":120,"regeneration":8,"metabolism":1.25,"palette":"ice"},
+  {"id":"custom","name":"Custom Sandbox","description":"Set your own population, nutrients, and energy demand.","status":"available","population":38,"food":140,"regeneration":10,"metabolism":0.65,"palette":"green"}
+]

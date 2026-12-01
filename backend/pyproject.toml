@@ -1,0 +1,6 @@
+[tool.pytest.ini_options]
+minversion = "9.2"
+pythonpath = [".."]
+testpaths = ["tests"]
+addopts = "-ra"
+norecursedirs = [".*", "build", "dist", "node_modules", "data", "experiments", "test-results"]
